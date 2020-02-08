@@ -105,5 +105,4 @@ Lines
 
 compose the query, widget and parameters and command to display results in a container, defined by `#transfers_timegraph` HTML selector. So the widget is displayed then.
 
-## Using JSFiddler
 
