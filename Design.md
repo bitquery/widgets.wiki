@@ -9,3 +9,5 @@ The whole system is combined from independent components:
 - [GraphQL](https://graphql.org/) interface for queries. This allows to specify which data is required, and it will decide how to query backend tables to deliver the data required;
 - Bitquery widgets, displaying data from [GraphQL](https://graphql.org/) queries to the web interface
 - A web page or application, embedding widgets to build ultimate user interface for users 
+
+[[images/design-high-level.png]]
