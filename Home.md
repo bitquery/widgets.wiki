@@ -1,9 +1,9 @@
 # Bitquery Widgets User Guide
 
-* [How to use widgets?](use)
-* [How widgets work?](design)
-* [Embedding widgets](embed)
-* [Interacting with widgets](interact)
+* [How to use widgets?](Usage)
+* [How widgets work?](Design)
+* [Embedding widgets](Embedding)
+* [Interacting with widgets](Interaction)
 
 
 
