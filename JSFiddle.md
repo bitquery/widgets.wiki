@@ -4,8 +4,8 @@ You can use excellent [JSFiddle](https://jsfiddle.net/) tool to create, modify a
 
 ## Examples
 
-* [Display monthly transfers in network](https://jsfiddle.net/bitquery/erk9v6px/)
-* [Display monthly transfers of address](https://jsfiddle.net/bitquery/tnxje8km/)
+* [Plot monthly transfers in network](https://jsfiddle.net/bitquery/erk9v6px/)
+* [Plot monthly transfers of address](https://jsfiddle.net/bitquery/tnxje8km/)
 * [Table of trades for an address in dark mode](https://jsfiddle.net/bitquery/Leoaxcpm/)
 
 
