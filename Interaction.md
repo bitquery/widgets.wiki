@@ -14,9 +14,13 @@ The buttons have the following meaning:
 
 ## GraphiQL panel
 
-[GraphiQL](https://github.com/graphql/graphiql) is a visual tool, called with a button from every widget. It allows to:
-
-- see, edit and apply GraphQL query for the widget
-- navigate GraphQL schema and explore new requests
+[GraphiQL](https://github.com/graphql/graphiql) is a visual tool, called with a button from every widget. 
 
 ![GraphiQL](images/graphiql.png)
+
+Using this tool, you can:
+
+- see, edit GraphQL query for the widget. Use the left query pane to edit the query. Note that GraphiQL helps you to edit the query by auto completion and error highlighting. Refer to the [GraphiQL](https://github.com/graphql/graphiql) documentation on usage details.
+- execute the query by pressing "Play" button on the top and see the response on the right pane
+- apply the changes by pressing "Apply" button on the bottom and displaying modified query on widget. Note, that the widget query is **not saved** in the widget, and after page reloading they will be lost, unless the page is programmed in the special way to save that changes.
+- navigate GraphQL schema and explore new requests. Button "Docs" opens the GraphQL schema navigator, which is a very useful tool for API exploration and building new queries.
