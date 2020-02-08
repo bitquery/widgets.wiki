@@ -59,3 +59,39 @@ Note that @v1.0 denotes the version to use. You can specify exact version ( @v1.
 
 In a simple scenario you just copy/paste these lines in the same place where to place widgets. However, if you going to place many widgets on the page or the web site, we recommend to include these lines just **once** in the head of the web site and do not insert them for every widget!
 
+### Container for widget
+
+A line:
+```
+<div id="transfers_timegraph"></div>
+```
+
+defines where you want widget content to be displayed. You can style this container using CSS to specify place, width and height of it. Widget will try to adopt to the size you specified. This is especially usefull to build mobile UI.
+
+### Library initializer
+
+A line:
+```
+ widgets.init('https://graphql.bitquery.io', 'apikey', {locale: 'en', theme: 'light'});
+```
+
+initializes the library and specify some parameters. Look  [Customizing widgets](Customization) section for more details.
+
+If you use multiple widgets on the page, this line can be placed just once.
+
+### GraphQL Query
+
+Lines
+```
+  var query = new widgets.query(`
+      query($currency: String!, $address: String!, $from: ISO8601DateTime, $till: ISO8601DateTime){
+...
+      }
+    `);
+```
+
+is a complete query for data to display the widget. Typically you will not touch it. However, you can play and modify the query even interactively, using provided GraphQL schema, look [Interacting with widgets](Interaction) section for details.
+
+The query has a set of parameters, starting with dollar sign. Reason to use parameters is that you may want to specify parameters from the page, for example to display the data for specific address in a date range as in this example.
+
+
