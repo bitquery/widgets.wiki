@@ -24,6 +24,11 @@ The whole request/response process works as:
 
 There are important points to mention in this process:
 
-* The query is **not** a part of the widget. Instead, the container ( in this example, web page ) is responsible for composing the complete GraphQL query. This makes usage of widgets much more flexible, as the same widget can be used with different blockchains, data, filters and dimensions. 
+* The query is **not** a part of the widget. Instead, the container ( in this example, web page ) is responsible for composing the complete GraphQL query. This makes usage of widgets much more flexible, as the same widget can be used with different blockchains, data, filters and dimensions. You even can customize this query on the fly, see [Interacting with widgets](interaction) section for details;
+
+* Container ( the page ) can interact with widgets using javascript. This allows to compose the queries dynamically, invoke widgets with required logic and listen to events. It allows to built very interactive interfaces as tools and dashboards;
+
+* The complexity of actual fetching the data from the blockchain and optimizing the queries is hidden and UI developer need to care about it.
+
 
 
