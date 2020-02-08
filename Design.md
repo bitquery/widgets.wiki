@@ -22,5 +22,8 @@ The whole request/response process works as:
 
 4. Widgets displays data using javascript, canvas and other capabilities depending on the type of the widgets.
 
+There are important points to mention in this process:
+
+* The query is **not** a part of the widget. Instead, the container ( in this example, web page ) is responsible for composing the complete GraphQL query. This makes usage of widgets much more flexible, as the same widget can be used with different blockchains, data, filters and dimensions. 
 
 
