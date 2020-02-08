@@ -2,7 +2,7 @@
 
 Bitquery widgets allow to visualize data from the blockchain. You can use widgets for:
 
-- build your own blockchain explorer. As starting point, an example explorer [Bitquery explorer](https://github.com/bitquery/explorer) [https://explorer.bitquery.io]() would help;
+- build your own blockchain explorer. Open sourced [Bitquery explorer](https://github.com/bitquery/explorer) [https://explorer.bitquery.io]() would help as good starting point and example;
 - create specialized tools for your wallet / project or crypto currency;
 - [Embed](Embedding) data from blockchain on your website or page. This can show activity of your project,
 metrics trends or staked funds;
