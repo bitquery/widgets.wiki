@@ -4,6 +4,7 @@
 * [How widgets work?](Design)
 * [Embedding widgets](Embedding)
 * [Interacting with widgets](Interaction)
+* [Customizing widgets](Customization)
 
 
 
