@@ -1,6 +1,9 @@
 # Embedding widgets on web page
 
-The simplest way to embed the widget is just copy-paste the Javascript code. Every widget has small "JS" button on the bottom:
+The simplest way to embed the widget is just copy-paste the Javascript code. You also can use [JSFiddle](JSFiddle examples) to play with before embedding the widget.
+
+
+To get the code for a widget, find a small "JS" button on the bottom of the widget:
 
 ![JS](images/jsbutton.png)
 
@@ -104,5 +107,4 @@ Lines
 ```
 
 compose the query, widget and parameters and command to display results in a container, defined by `#transfers_timegraph` HTML selector. So the widget is displayed then.
-
 
