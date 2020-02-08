@@ -1,8 +1,6 @@
 # Embedding widgets on web page
 
-The simplest way to embed the widget is just copy-paste the Javascript code. You also can use [JSFiddle]
-
-[JSFiddle examples](JSFiddle) to play with before embedding the widget.
+The simplest way to embed the widget is just copy-paste the Javascript code. You also can use [JSFiddle examples](JSFiddle) to play with before embedding the widget.
 
 
 To get the code for a widget, find a small "JS" button on the bottom of the widget:
