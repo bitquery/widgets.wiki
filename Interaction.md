@@ -19,3 +19,4 @@ The buttons have the following meaning:
 - see, edit and apply GraphQL query for the widget
 - navigate GraphQL schema and explore new requests
 
+![GraphiQL](images/graphiql.png)
