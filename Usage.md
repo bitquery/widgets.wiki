@@ -15,6 +15,6 @@ That's why we implemented several interfaces, allowing to extend and customize w
 
 - visual interface, allowing to [interact](Interaction) with them on the web page. Widget is not just a display of the data, it serves as the interface to specific data, allowing to construct new queries and immediately see the results.
 - backend interface to blockchain data, built on  [GraphQL](https://graphql.org/). It has self-descriptive schema, allowing to build queries in auto-completion mode
-- Javascript API to widgets to control the behavior of widgets on the web page
+- Widgets javascript API to control the behavior of widgets on the web page
 
 We encourage everyone to build new widgets and extend our explorer in the scope of open source projects.
