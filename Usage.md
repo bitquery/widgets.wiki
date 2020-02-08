@@ -9,8 +9,12 @@ metrics trends or staked funds;
 - create a dashboard of data related to a specific blockchain / protocol / project.
 This can be used to show some case, trends or serve explorational, scientific goals.
 
-We understand, that in many cases just looking on data from the blockchain is **not enough**.
-In many cases you have to look a related data, dig in or out. Effectively it involves either building new queries to the blockchain data, or selecting 
+In many cases just looking on data from the blockchain is **not enough**, you have to look a related data, dig in, or expand out to see bigger or more detailed picture. Effectively it involves either building new queries to the blockchain data, or selecting data with different metrics or dimensions. 
+
 That's why we implemented several interfaces, allowing to extend and customize widgets:
 
-- visual interface, allowing to [interact](Interaction) with them after they are embedded.
+- visual interface, allowing to [interact](Interaction) with them on the web page. Widget is not just a display of the data, it serves as the interface to specific data, allowing to construct new queries and immediately see the results.
+- backend interface to blockchain data, built on  [GraphQL](https://graphql.org/). It has self-descriptive schema, allowing to build queries in auto-completion mode
+- Javascript API to widgets to control the behavior of widgets on the web page
+
+We encourage everyone to build new widgets and extend our explorer in the scope of open source projects.
