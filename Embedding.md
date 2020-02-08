@@ -94,4 +94,16 @@ is a complete query for data to display the widget. Typically you will not touch
 
 The query has a set of parameters, starting with dollar sign. Reason to use parameters is that you may want to specify parameters from the page, for example to display the data for specific address in a date range as in this example.
 
+### Rendering command
+
+Lines
+
+```
+    var wdts = new widgets.transfers_by_time('#transfers_timegraph', query, 'binance.transfers');
+    query.request({"limit": 10, "offset": 0, "currency": "BNB", "address": "bnb1qu59r9degdxqtzvhsqupcrnnwtr6qdv3n3usgg", "from": null, "till": null});
+```
+
+compose the query, widget and parameters and command to display results in a container, defined by `#transfers_timegraph` HTML selector. So the widget is displayed then.
+
+## Using JSFiddler
 
