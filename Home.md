@@ -1,1 +1,2 @@
-Welcome to the widgets wiki!
+# Bitquery Widgets User Guide
+
